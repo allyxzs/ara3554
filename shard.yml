@@ -1,0 +1,10 @@
+name: ara3554
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Street Photography Practice Coach — plans a gentle practice routine for street frames: sessions, frames, review time and a 4-week goal (ARA 3554, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3554:
+    main: src/main.cr
